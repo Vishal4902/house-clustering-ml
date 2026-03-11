@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏠 House Clustering using Machine Learning
 
 An interactive **Machine Learning dashboard** that groups houses into clusters based on housing characteristics such as income, population, and number of rooms. The project uses K-Means clustering and provides an intuitive **Streamlit web interface** for users to explore the dataset and predict house clusters.
@@ -162,3 +163,6 @@ Vishal Sharma
 Aspiring Machine Learning Engineer with interest in data analysis, machine learning models, and interactive ML applications.
 
 ---
+=======
+# house-clustering-ml
+>>>>>>> 5e3666b8fde1f742401ee3982b3a4084d767623c
